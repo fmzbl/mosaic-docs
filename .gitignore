@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.tmp
+*.swp
+.DS_Store
+*.aux
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.log
+log_*.txt
+/paper/category-paper.html
+/paper/systems-paper.html
+/paper/examples-paper.html
